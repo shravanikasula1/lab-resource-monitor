@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="home-body">
+    <div class="form-box">
+        <h1>Student Registration</h1>
+
+        <form method="POST">
+            <label>Student ID</label>
+            <input type="text" name="student_id" required>
+
+            <label>Full Name</label>
+            <input type="text" name="name" required>
+
+            <label>Email</label>
+            <input type="email" name="email" required>
+
+            <label>Password</label>
+            <input type="password" name="password" required>
+
+            <label>Branch</label>
+            <input type="text" name="branch" placeholder="CSE AIML" required>
+
+            <label>Year</label>
+            <input type="text" name="year" placeholder="4th Year" required>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p class="center">Already registered? <a href="/login">Login</a></p>
+    </div>
+</body>
+</html>

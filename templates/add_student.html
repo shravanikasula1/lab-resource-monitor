@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Schedule</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav>
+        <h2>Lab Monitor</h2>
+        <div>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/logs">Logs</a>
+        </div>
+    </nav>
+
+    <section class="form-box">
+        <h1>Add Student Schedule</h1>
+
+        <form method="POST">
+            <label>Student ID</label>
+            <input type="text" name="student_id" required>
+
+            <label>EC2 Instance ID</label>
+            <input type="text" name="instance_id" required>
+
+            <label>Start Hour</label>
+            <input type="number" name="start_hour" min="0" max="23" placeholder="9" required>
+
+            <label>End Hour</label>
+            <input type="number" name="end_hour" min="0" max="23" placeholder="17" required>
+
+            <label>Professor Email</label>
+            <input type="email" name="professor_email" required>
+
+            <button type="submit">Save Schedule</button>
+        </form>
+    </section>
+</body>
+</html>

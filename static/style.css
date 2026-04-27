@@ -1,0 +1,174 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BACKGROUND */
+body {
+    background: #f5f7fb;
+}
+
+/* HOME PAGE */
+.home-body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+.hero {
+    background: white;
+    padding: 50px;
+    border-radius: 16px;
+    text-align: center;
+    width: 550px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.hero h1 {
+    color: #1e3c72;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: #1e3c72;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    margin: 5px;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: #16325c;
+}
+
+.secondary {
+    background: #2a5298;
+}
+
+/* NAVBAR */
+nav {
+    background: #1e3c72;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* CONTAINER */
+.container {
+    padding: 40px;
+}
+
+.container h1 {
+    color: #1e3c72;
+    margin-bottom: 20px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: #1e3c72;
+    color: white;
+    padding: 14px;
+}
+
+td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #f1f5ff;
+}
+
+/* FORM */
+.form-box {
+    width: 420px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.form-box h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1e3c72;
+}
+
+label {
+    margin-top: 10px;
+    display: block;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background: #1e3c72;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+button:hover {
+    background: #16325c;
+}
+
+/* FLASH MESSAGE */
+.flash {
+    text-align: center;
+    margin: 10px;
+    color: red;
+}
+
+/* CENTER TEXT */
+.center {
+    text-align: center;
+    margin-top: 15px;
+}

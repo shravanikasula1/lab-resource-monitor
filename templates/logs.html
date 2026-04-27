@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Monitor Logs</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav>
+        <h2>Lab Monitor</h2>
+        <div>
+            <a href="/dashboard">Dashboard</a>
+            <a href="/add-schedule">Add Schedule</a>
+        </div>
+    </nav>
+
+    <section class="container">
+        <h1>Monitoring Logs</h1>
+
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Student ID</th>
+                <th>Instance ID</th>
+                <th>Status</th>
+                <th>Message</th>
+            </tr>
+
+            {% for log in logs %}
+            <tr>
+                <td>{{ log.timestamp }}</td>
+                <td>{{ log.student_id }}</td>
+                <td>{{ log.instance_id }}</td>
+                <td>{{ log.status }}</td>
+                <td>{{ log.message }}</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </section>
+</body>
+</html>

@@ -1,0 +1,4 @@
+AWS_REGION=ap-south-1
+SNS_TOPIC_ARN=arn:aws:sns:ap-south-1:495680546572:LabResourceAlerts
+SCHEDULE_TABLE=StudentSchedules
+LOG_TABLE=LabMonitorLogs
